@@ -1,0 +1,32 @@
+
+CLINICAL NOTE - PATIENT ENCOUNTER
+
+Date: January 15, 2024
+Patient ID: [REDACTED]
+Provider: Dr. Smith
+
+CHIEF COMPLAINT:
+Patient presents with worsening hypertension despite current medication regimen.
+
+HISTORY OF PRESENT ILLNESS:
+Patient is a 58-year-old male with a history of hypertension and type 2 diabetes mellitus. He was started on Lisinopril 20mg PO once daily approximately 6 months ago. Blood pressure readings at home have been consistently elevated (150/95 mmHg). Patient also reports experiencing persistent dry cough for the past 3 weeks, which he attributes to seasonal allergies.
+
+CURRENT MEDICATIONS:
+1. Lisinopril 20mg orally once daily for hypertension
+2. Metformin 1000mg PO BID for diabetes management
+3. Atorvastatin 40mg PO at bedtime for hyperlipidemia
+
+ASSESSMENT AND PLAN:
+Given the persistent dry cough (likely ACE inhibitor-induced) and inadequate blood pressure control, I recommend discontinuing Lisinopril and switching to Losartan 50mg PO once daily. Patient tolerated Metformin well with no gastrointestinal side effects reported. Continue current dose. Atorvastatin to be continued as prescribed.
+
+ADVERSE REACTIONS NOTED:
+- Persistent dry cough associated with Lisinopril use (moderate severity, leading to medication change)
+
+FOLLOW-UP:
+Patient to return in 4 weeks for blood pressure recheck and assessment of cough resolution.
+
+NEW PRESCRIPTIONS:
+- Losartan 50mg PO once daily (30-day supply)
+
+DISCONTINUED MEDICATIONS:
+- Lisinopril 20mg (due to adverse reaction)
