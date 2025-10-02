@@ -856,5 +856,9 @@ For questions, issues, or contributions:
 ---
 
 **Built with ❤️ for healthcare professionals and researchers**
+**useful Links**
+https://www.kaggle.com/code/parulpandey/using-langextract-with-gemini
+https://towardsdatascience.com/can-langextract-turn-messy-clinical-notes-into-structured-data/
+https://github.com/google/langextract/tree/main
 
 *Remember: Always prioritize patient privacy and data security when working with clinical information.*
